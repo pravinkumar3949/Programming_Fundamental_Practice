@@ -5,3 +5,15 @@
 /markdown.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+# Intellij Idea
+.Idea/
+# Compiled output
+out/
+# Build file
+target/
+#os files
+.Ds_store
+Thumbs.db
+# Java files
+*.class
+
